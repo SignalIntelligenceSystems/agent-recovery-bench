@@ -1,0 +1,1 @@
+Run the selected synthetic ARB scripted recovery policy against checked public views provided by the trusted host controller. Return only a declared action, or acknowledge the terminal null message. No network, external service, or live model is needed. The controller and grading are outside your environment.
